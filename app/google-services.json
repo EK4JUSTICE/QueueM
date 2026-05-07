@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "30394908121",
+    "project_id": "queuem-c4c9d",
+    "storage_bucket": "queuem-c4c9d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:30394908121:android:ce5f3f2065e38dc1842dc8",
+        "android_client_info": {
+          "package_name": "com.example.queuem"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "30394908121-tuk66req5o9rlgfufh2mpkg3fpqe9bu1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.queuem",
+            "certificate_hash": "74022432c88d358894b3da8253429b13b6a0a41d"
+          }
+        },
+        {
+          "client_id": "30394908121-pvbbpkf26uh9532kfoapbjrkh6c332qh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrfZx4T2pqfhSYf6YVUbP_jvXga2xp-PI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "30394908121-pvbbpkf26uh9532kfoapbjrkh6c332qh.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
